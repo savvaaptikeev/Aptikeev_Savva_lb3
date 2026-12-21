@@ -1,0 +1,12 @@
+move_up w
+move_down s
+move_left a
+move_right d
+area_damage e
+ranged_strike r
+heal f
+teleport t
+switch_view v
+save k
+load l
+quit q

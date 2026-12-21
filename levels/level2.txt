@@ -1,0 +1,22 @@
+11
+###########
+#.........#
+#...2.....#
+#..#..#...#
+#.........#
+#...#..3..#
+#.........#
+#....#....#
+#..2......#
+#.........#
+###########
+player 2 4
+ally 2 5
+ally 2 6
+enemy 8 4 2
+enemy 8 5 2
+enemy 8 6 2
+status 4 4 slowing
+status 5 5 shield
+status 6 6 overload
+status 7 3 burning

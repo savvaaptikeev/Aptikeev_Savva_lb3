@@ -1,0 +1,35 @@
+standard player @ green
+standard ally A default
+standard enemy E default
+standard wall # default
+standard normal . default
+standard heavy ~ default
+standard very_heavy * default
+standard status ? default
+
+highlight_enemies player @ green
+highlight_enemies ally A default
+highlight_enemies enemy X red
+highlight_enemies wall # default
+highlight_enemies normal . default
+highlight_enemies heavy ~ default
+highlight_enemies very_heavy * default
+highlight_enemies status ? default
+
+highlight_impassable player @ green
+highlight_impassable ally A default
+highlight_impassable enemy E default
+highlight_impassable wall # red
+highlight_impassable normal . default
+highlight_impassable heavy ~ default
+highlight_impassable very_heavy * default
+highlight_impassable status ? default
+
+highlight_status player @ green
+highlight_status ally A default
+highlight_status enemy E default
+highlight_status wall # default
+highlight_status normal . default
+highlight_status heavy ~ default
+highlight_status very_heavy * default
+highlight_status status + cyan
